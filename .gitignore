@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 .env
+data/videos/
+data/frames/
+data/chroma_db/
