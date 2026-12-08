@@ -5,7 +5,9 @@
 Lancement : uv run streamlit run app.py (ou double-clic sur lancer.bat)
 """
 import io
+import sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import streamlit as st
 from PIL import Image, UnidentifiedImageError
 from siglip_utils import DEVICE, SIGLIP_MODEL, load_siglip_model
